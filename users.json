@@ -1,0 +1,65 @@
+{
+  "users": [
+    {
+      "id": "user-001",
+      "username": "admin",
+      "password": "admin123",
+      "email": "admin@tenant1.com",
+      "tenant": "tenant1",
+      "role": "Admin",
+      "firstName": "Admin",
+      "lastName": "User"
+    },
+    {
+      "id": "user-002",
+      "username": "analyst",
+      "password": "analyst123",
+      "email": "analyst@tenant1.com",
+      "tenant": "tenant1",
+      "role": "Alpha",
+      "firstName": "Analyst",
+      "lastName": "User"
+    },
+    {
+      "id": "user-003",
+      "username": "viewer",
+      "password": "viewer123",
+      "email": "viewer@tenant1.com",
+      "tenant": "tenant1",
+      "role": "Gamma",
+      "firstName": "Viewer",
+      "lastName": "User"
+    },
+    {
+      "id": "user-004",
+      "username": "admin2",
+      "password": "admin123",
+      "email": "admin@tenant2.com",
+      "tenant": "tenant2",
+      "role": "Admin",
+      "firstName": "Admin",
+      "lastName": "Tenant2"
+    },
+    {
+      "id": "user-005",
+      "username": "analyst2",
+      "password": "analyst123",
+      "email": "analyst@tenant2.com",
+      "tenant": "tenant2",
+      "role": "Alpha",
+      "firstName": "Analyst",
+      "lastName": "Tenant2"
+    }
+  ],
+  "clients": [
+    {
+      "client_id": "superset-client",
+      "client_secret": "superset-secret-key",
+      "redirect_uris": [
+        "http://localhost:8088/oauth-authorized/custom-oauth",
+        "http://localhost:8888/oauth-authorized/custom-oauth"
+      ],
+      "allowed_tenants": ["tenant1", "tenant2"]
+    }
+  ]
+}
